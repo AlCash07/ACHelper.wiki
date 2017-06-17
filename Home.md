@@ -6,3 +6,4 @@
 
 Currently tested only on Mac, supposed to work on Linux. Windows isn't supported until someone assists me with it (shouldn't be hard): [how can I help](/AlCash07/ACHelper/wiki/help)
 
+* [Installation](/AlCash07/ACHelper/wiki/Installation)
