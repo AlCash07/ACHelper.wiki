@@ -5,9 +5,9 @@ The latest version can be found on the [releases page](https://github.com/AlCash
 
 Download `ACHelper.jar` along with the source code. You'll need to copy the following files from the source code to the contest directory:
 - `ACHelper.xml` - configuration file;
-- scripts for your operating system and templates for your programming language (`scripts` and `templates` folders).
+- scripts for your operating system and templates for your programming language (`scripts` and `templates` directories).
 
-Download `testlib.h` and put it in the templates directory.
+Download `testlib.h` and put it in the templates directory where the checkers reside.
 
 Default C++ templates use stream input/output. If you want to change that, you'll have to modify most template files including `tester.cpp`. [The following code](https://github.com/slycelote/caide/tree/release/libcaide/doc/samples/cstyle-io/cpplib) should be helpful for scanf/printf.
 
