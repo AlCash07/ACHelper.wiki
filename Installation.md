@@ -11,7 +11,7 @@ Download `testlib.h` and put it in the templates directory where the checkers re
 
 Default C++ templates use stream input/output. If you want to change that, you'll have to modify most template files including `tester.cpp`. [The following code](https://github.com/slycelote/caide/tree/release/libcaide/doc/samples/cstyle-io/cpplib) should be helpful for scanf/printf.
 
-Install [CMake](https://cmake.org/) in case you didn't already.
+Install [CMake](https://cmake.org/) in case you haven't already.
 
 Build [Caide C++ code inliner](https://github.com/slycelote/caide-cpp-inliner) following the instruction in readme. Alternatively, use any other inliner you like.
 
