@@ -29,4 +29,6 @@ Build [Caide C++ code inliner](https://github.com/slycelote/caide-cpp-inliner) f
 4. templates/cpp/CMakeLists.txt, the main configuration file for CMake
 - set INCLUDES_DIR to the directory with your custom library header files;
 - update TEMPLATES_DIR and CHECKERS_DIR if necessary;
-- set CODE_INLINER to the code inliner path you build above.
+- set CODE_INLINER to the code inliner path you built above.
+
+Now launch ACHelper.jar and enjoy.
