@@ -4,7 +4,7 @@
 * solution checking and debugging on the samples inside the IDE
 * inlining custom library code before submission
 
-Only **C++** templates are implemented at the moment, but nothing prevents adding other languages.
+Only **C++** templates are implemented at the moment, but nothing prevents from adding other languages.
 
 Currently tested only on **Mac**, supposed to work on Linux. Windows isn't supported until someone assists me with it (shouldn't be hard).
 
