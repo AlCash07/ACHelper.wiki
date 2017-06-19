@@ -6,7 +6,6 @@
 
 Only **C++** templates are implemented at the moment, but nothing prevents from adding other languages.
 
-Currently tested only on **Mac**, supposed to work on Linux. Windows isn't supported until someone assists me with it (shouldn't be hard).
+Currently tested only on **Mac**, supposed to work on Linux. Windows isn't supported until someone assists me with it (shouldn't be hard), more details on that here: [How to contribute](/ACHelper/wiki/How-to-contribute)
 
 * [Installation](/AlCash07/ACHelper/wiki/Installation)
-* [How to contribute](/ACHelper/wiki/How-to-contribute)
