@@ -1,6 +1,4 @@
-## How to contribute
-
-Create a pull request from a fork: [instruction](https://help.github.com/articles/creating-a-pull-request-from-a-fork/)
+If you'd like to commit your changes, create a pull request from a fork: [instruction](https://help.github.com/articles/creating-a-pull-request-from-a-fork/)
 
 ## Problem parsers
 
