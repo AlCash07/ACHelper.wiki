@@ -1,3 +1,5 @@
+ACHelper isn't simply "download and run", but that's because it automates as much as possible after the initial configuration.
+
 Only the essential steps are listed below. Consult other pages for more detailed information.
 
 ## Downloads
@@ -13,7 +15,7 @@ Default C++ templates use stream input/output. If you want to change that, you'l
 
 Install [CMake](https://cmake.org/) in case you haven't already.
 
-Build [Caide C++ code inliner](https://github.com/slycelote/caide-cpp-inliner) following the instruction in readme. Alternatively, use any other inliner you like.
+Build [Caide C++ code inliner](https://github.com/slycelote/caide-cpp-inliner) `cmd` command line tool following the instruction in readme. Alternatively, use any other inliner you like.
 
 ## Configuration files
 1. `ACHelper.xml`, the main configuration file
