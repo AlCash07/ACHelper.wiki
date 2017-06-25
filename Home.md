@@ -4,7 +4,7 @@
 * solution checking and debugging on the samples inside the IDE
 * inlining custom library code before submission
 
-The application itself is written in Java, so it's cross-platform and language-independent. It's limited only by the provided templates. Only **C++** templates are implemented at the moment.
+The application itself is written in Java and is cross-platform. It can be used with any programming language and is limited only by the provided templates. Only **C++** templates are implemented at the moment.
 
 Currently tested only on **Mac**, supposed to work on Linux. Windows isn't supported until someone assists me with it (shouldn't be hard), more details on that here: [How to contribute](/AlCash07/ACHelper/wiki/How-to-contribute)
 
