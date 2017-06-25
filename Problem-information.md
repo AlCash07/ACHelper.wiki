@@ -20,4 +20,4 @@ Problem description consists of the following fields. Some of them are modified 
 * Custom checker flag (`@custom_checker@`) - in the case when default checker is not appropriate, a separate target is created where you can implement your own Testlib checker. Compile it before launching the tester. I don't expect this feature to be used during the contests, but it can be useful for problem preparation.
 * Checker compiler options (`@checker_compiler_options@`) - for default checker, it specifies epsilon used for floating number comparison, and whether to use absolute or relative error (or the minimum of them).
 
-Also, all the fields that are configurable at any time have corresponding fields with `_changed` suffix (for example, `time_limit_changed`) that allow project regeneration only when necessary.
+Also, all the fields that are configurable on the problem tab have corresponding fields with `_changed` suffix (for example, `time_limit_changed`) that allow project regeneration only when necessary.
