@@ -6,10 +6,10 @@
 * Write the solution.
 * Run the problem target in Release (or RelWithDegInfo) mode to see the results on samples.
 * In case the solution doesn't pass the tests:
-    - you can write debug output to `std::cout` and it will be shown in the console;
+    - you can write debug output to `std::cout` and it should be shown in the console;
     - switch to Debug mode and debug the solution on samples. If you want to run on the specific sample, you can move it to the top in the interface, or mark other samples as skipped.
 * In case you want to add more test cases, either use the interface or create the files in the problem directory, they will be added automatically.
-* Once the solution is ready, submit `submission.cpp` from the project root directory. It was created in the background during the last launch and contains the inlined code from your library. [Caide code inliner](https://github.com/slycelote/caide-cpp-inliner) also removes unused code, so it's possible for it to remove something that is actually used. You can check that by compiling the `submission` target, and in case something went wrong, create an issue on GitHub and submit `Project/caide/inline.cpp` file instead - it contains all the inlined code. It may be too large though depending on what you included.
+* Once the solution is ready, submit `submission.cpp` from the project root directory. It was created in the background during the last launch and contains the inlined code from your library. [Caide code inliner](https://github.com/slycelote/caide-cpp-inliner) also removes unused code, and it's possible for it to remove something that is actually used. You can check that by compiling the `submission` target, and in case something went wrong, create an issue on GitHub and submit `Project/caide/inline.cpp` file instead - it contains all the inlined code. It may be too large though depending on what you included. It's highly advised to make sure the inliner works with your library before using it on the live contest.
 
 ## Google Code Jam and Facebook Hacker Cup
 
