@@ -2,7 +2,7 @@
 
 * Before the contest, open New Contest dialog, paste the link and enter start time to schedule the parsing.
 * If contest parsing isn't supported for the platform, click CHelper [Chrome extension](https://chrome.google.com/webstore/detail/chelper-extension/eicjndbmlajfjdhephbcjdeegmmoadip) icon on the problem page (or use New Problem dialog, but the extension works in more cases).
-* Open the generated project in your IDE.
+* Open the generated project in your IDE. It's inside the `Project` directory by default.
 * Write the solution.
 * Run the problem target in Release (or RelWithDegInfo) mode to see the results on samples.
 * In case the solution doesn't pass the tests:
